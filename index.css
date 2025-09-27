@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Delius&display=swap");
+*{
+    font-family: "Delius";
+    font-weight: 500;
+}
+.items{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    border-radius: 2.5rem;
+    place-items: center;   
+}
+#card{
+    border-radius: 2.5rem;
+    padding: 0.5rem;
+    text-align: center;
+    background: rgb(40, 94, 40);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+#strMealThumb{
+    width: 100%;
+    padding: 1rem;
+    border-radius: 2.5rem;
+}
+#strMeal{
+    text-align: center;
+    padding-top: 0.2rem;
+    color: white;
+}
+@media (min-width:600px){
+    .items{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(min-width:900px){
+    .items{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
